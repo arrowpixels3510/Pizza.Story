@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#24231f" />
+    <title>Pizza Menu | StoneFire Pizza Story, Vadodara</title>
+    <meta
+      name="description"
+      content="Explore the menu categories at StoneFire Pizza Story in Vadodara."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/app.js"></script>
+    <style>
+      /* Local menu category photography: added without changing the site's existing design. */
+      .menu-categories .category-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 14px;
+      }
+      .menu-categories .category-card {
+        position: relative;
+        display: block;
+        height: 235px;
+        min-height: 235px;
+        padding: 0;
+        overflow: hidden;
+        border: 0;
+        background: #24231f;
+        isolation: isolate;
+      }
+      .menu-categories .category-card img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        display: block;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+        z-index: -2;
+      }
+      .menu-categories .category-card::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          180deg,
+          rgba(0, 0, 0, 0.08) 20%,
+          rgba(0, 0, 0, 0.78) 100%
+        );
+        z-index: -1;
+      }
+      .menu-categories .category-card:hover {
+        background: #24231f;
+        border-color: transparent;
+        transform: translateY(-4px);
+      }
+      .menu-categories .category-card:hover img {
+        transform: scale(1.06);
+      }
+      .menu-categories .category-card > span {
+        position: absolute;
+        top: 15px;
+        left: 17px;
+        color: #fff;
+        font-size: 9px;
+        letter-spacing: 1.5px;
+      }
+      .menu-categories .category-card h3 {
+        position: absolute;
+        left: 19px;
+        right: 12px;
+        bottom: 17px;
+        color: #fff;
+        font: 600 25px/1.15 var(--serif);
+        margin: 0;
+        text-shadow: 0 1px 8px rgba(0, 0, 0, 0.25);
+      }
+      .menu-categories .category-card p {
+        display: none;
+      }
+      @media (max-width: 1000px) {
+        .menu-categories .category-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+      @media (max-width: 720px) {
+        .menu-categories .category-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 9px;
+        }
+        .menu-categories .category-card {
+          height: 190px;
+          min-height: 190px;
+        }
+        .menu-categories .category-card h3 {
+          left: 12px;
+          bottom: 12px;
+          font-size: 19px;
+        }
+        .menu-categories .category-card > span {
+          top: 10px;
+          left: 11px;
+        }
+      }
+      @media (max-width: 380px) {
+        .menu-categories .category-card {
+          height: 155px;
+          min-height: 155px;
+        }
+        .menu-categories .category-card h3 {
+          font-size: 16px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="announcement">
+      70% HYDRATION <span></span> 72 HOURS OF FERMENTATION <span></span> 12-INCH
+      ARTISAN PIZZAS
+    </div>
+    <header class="site-header">
+      <a class="brand" href="index.html"
+        ><span class="brand-mark">SF<span>✳</span></span
+        ><span class="brand-name">STONEFIRE<small>PIZZA STORY</small></span></a
+      ><button
+        class="menu-toggle"
+        aria-label="Open navigation"
+        aria-expanded="false"
+      >
+        <i></i><i></i>
+      </button>
+      <nav class="main-nav">
+        <a href="index.html">Home</a><a href="about.html">Our Story</a
+        ><a class="active" href="menu.html">Menu</a
+        ><a href="gallery.html">Gallery</a><a href="contact.html">Find Us</a
+        ><a class="nav-cta" href="#pizza-menu">Order enquiry <span>↗</span></a>
+      </nav>
+    </header>
+    <main>
+      <section class="page-hero menu-hero">
+        <div
+          class="page-hero-image"
+          style="
+            background-image: url(&quot;https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=1800&q=85&quot;);
+          "
+        ></div>
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content">
+          <span class="eyebrow light">STONEFIRE / THE MENU</span>
+          <h1>Good food.<br /><em>Good stories.</em></h1>
+          <p>Explore our menu categories and find something you'll love.</p>
+        </div>
+      </section>
+      <section class="menu-categories section-pad" id="menu-categories">
+        <div class="section-heading">
+          <div>
+            <span class="section-number">01 / EXPLORE THE MENU</span>
+            <p class="eyebrow">MADE FOR SHARING</p>
+            <h2>Find your <em>favourite.</em></h2>
+          </div>
+          <p class="menu-category-intro">
+            From our signature pizzas to something refreshing, there's a little
+            something for every appetite.
+          </p>
+        </div>
+        <div class="category-grid">
+          <article class="category-card category-pizza">
+            <img
+              src="images/pizza.jpg"
+              alt="Freshly baked artisan pizza"
+              loading="lazy"
+            /><span>01</span>
+            <h3>Pizza</h3>
+          </article>
+          <article class="category-card">
+            <img
+              src="images/calzone.jpg"
+              alt="Golden baked cheese-filled calzone"
+              loading="lazy"
+            /><span>02</span>
+            <h3>Calzone</h3>
+          </article>
+          <article class="category-card">
+            <img
+              src="images/appetizers.jpg"
+              alt="Italian appetizers, bruschetta and arancini"
+              loading="lazy"
+            /><span>03</span>
+            <h3>Appetizers</h3>
+          </article>
+          <article class="category-card">
+            <img
+              src="images/pasta.jpg"
+              alt="Penne pasta with tomato sauce and parmesan"
+              loading="lazy"
+            /><span>04</span>
+            <h3>Pasta</h3>
+          </article>
+          <article class="category-card">
+            <img
+              src="images/dips.jpg"
+              alt="Assorted dipping sauces"
+              loading="lazy"
+            /><span>05</span>
+            <h3>Dips</h3>
+          </article>
+          <article class="category-card">
+            <img
+              src="images/beverages.jpg"
+              alt="Refreshing fruit and lemon beverages"
+              loading="lazy"
+            /><span>06</span>
+            <h3>Beverages</h3>
+          </article>
+          <article class="category-card">
+            <img
+              src="images/shakes.jpg"
+              alt="Chocolate and berry shakes and smoothies"
+              loading="lazy"
+            /><span>07</span>
+            <h3>Shakes &amp; Smoothies</h3>
+          </article>
+          <article class="category-card">
+            <img
+              src="images/slush.jpg"
+              alt="Colourful fruit slush drinks"
+              loading="lazy"
+            /><span>08</span>
+            <h3>Slush</h3>
+          </article>
+        </div>
+        <p class="menu-category-footnote">
+          For current item availability and menu details, please contact our
+          team.
+        </p>
+      </section>
+      <section class="order-bar">
+        <div>
+          <span class="eyebrow light">A TABLE, A PIZZA, A GOOD TIME</span>
+          <h2>Your next <em>pizza story awaits.</em></h2>
+          <p>Visit us and discover your StoneFire favourites.</p>
+        </div>
+        <a class="button button-light" href="contact.html"
+          >Find your Pizza Story <span>↗</span></a
+        >
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-top">
+        <a class="brand brand-footer" href="index.html"
+          ><span class="brand-mark">SF<span></span></span
+          ><span class="brand-name"
+            >STONEFIRE<small>PIZZA STORY</small></span
+          ></a
+        >
+        <p>Slow dough. Bold stories.<br />Good times around the table.</p>
+        <a class="footer-phone" href="tel:+918000024604">+91 80000 24604 ↗</a>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year></span> STONEFIRE PIZZA STORY</span>
+        <div>
+          <a href="about.html">Our Story</a><a href="index.html">Home</a
+          ><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a>
+        </div>
+        <span>MADE FOR THE LOVE OF PIZZA</span>
+      </div>
+    </footer>
+  </body>
+</html>
